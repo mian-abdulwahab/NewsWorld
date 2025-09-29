@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/NewsWorld/static/css/main.f855e6bc.css",
+    "main.js": "/NewsWorld/static/js/main.53fad98a.js",
+    "static/js/453.f0af0c5b.chunk.js": "/NewsWorld/static/js/453.f0af0c5b.chunk.js",
+    "static/media/8.gif": "/NewsWorld/static/media/8.1ab88629e0a058182627.gif",
+    "index.html": "/NewsWorld/index.html",
+    "main.f855e6bc.css.map": "/NewsWorld/static/css/main.f855e6bc.css.map",
+    "main.53fad98a.js.map": "/NewsWorld/static/js/main.53fad98a.js.map",
+    "453.f0af0c5b.chunk.js.map": "/NewsWorld/static/js/453.f0af0c5b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.53fad98a.js"
+  ]
+}
